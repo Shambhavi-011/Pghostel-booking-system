@@ -1,0 +1,216 @@
+pg_id,pg_name,city,listed_price,expected_price,price_ratio,verification_status,data_completeness_%,review_reasons,needs_review
+MRT020,RS PG,Meerut,2000,4720,0.42,Partially Verified,71,much cheaper than similar listings,True
+PG163,Fortune PG and Guest House,Ghaziabad,3000,6750,0.44,Unverified,57,much cheaper than similar listings; not verified,True
+PG162,Shree Ji PG,Ghaziabad,3500,7280,0.48,Unverified,57,much cheaper than similar listings; not verified,True
+PG039,S K PG,Noida,3500,6850,0.51,Partially Verified,86,much cheaper than similar listings,True
+MRT015,Basera Boys Hostel,Meerut,2500,4550,0.55,Partially Verified,71,much cheaper than similar listings,True
+PG152,PG Homes Crossings Republik,Ghaziabad,4000,5770,0.69,Pending Verification,29,few details published; not verified,True
+PG151,PG for Girls NH24 near ABES,Ghaziabad,4000,5120,0.78,Unverified,14,few details published; not verified,True
+PG150,PG for Boys NH24 near ABES,Ghaziabad,3000,3790,0.79,Unverified,29,few details published; not verified,True
+PG166,PG for Boys Adhyatmik Nagar,Ghaziabad,5000,4740,1.05,Unverified,29,few details published; not verified,True
+PG126,Bhardwaj Boys Hostel,Meerut,6500,6160,1.06,Pending Verification,29,few details published; not verified,True
+PG124,Rani Chennamma Girls Hostel,Meerut,7000,5470,1.28,Pending Verification,29,few details published; not verified,True
+PG164,Sweet Home Accommodation,Ghaziabad,9000,5180,1.74,Unverified,57,much pricier than similar listings; not verified,True
+PG132,Yadus Girls Hostel and PG,Meerut,2400,3990,0.6,Pending Verification,71,not verified,False
+MRT011,Executive Stay PG,Meerut,5000,7950,0.63,Partially Verified,86,,False
+PG134,XYZ Girls PG,Meerut,2000,3110,0.64,Pending Verification,57,not verified,False
+MRT013,WHITE PARADISE Girl’s PG & Hostel,Meerut,4200,6390,0.66,Partially Verified,57,,False
+MRT019,Aashiyana PG,Meerut,2200,3360,0.66,Partially Verified,71,,False
+PG138,The Admiral Men PG,Meerut,4000,6060,0.66,Pending Verification,57,not verified,False
+PG0107,Raj Niwas PG,Noida,6500,9660,0.67,Partially Verified,100,,False
+GZ003,Shree Hari PG,Ghaziabad,4000,5610,0.71,Pending Verification,57,not verified,False
+MRT005,Deepmalika PG For Working Professionals,Meerut,5000,6860,0.73,Partially Verified,71,,False
+PG0114,Heritage Royal PG,Noida,6499,8690,0.75,Partially Verified,86,,False
+PG133,Second Home Hostel,Meerut,2700,3620,0.75,Pending Verification,57,not verified,False
+PG041,Mannat Verified Girls PG,Noida,7000,9250,0.76,Partially Verified,86,,False
+PG0011,Comfort Stay Girls and Boys PG,Noida,7000,9090,0.77,Partially Verified,86,,False
+PG046,Sagar PG House,Noida,7000,9090,0.77,Partially Verified,100,,False
+PG0010,Sree Shyam PG,Noida,5000,6350,0.79,Partially Verified,100,,False
+PG161,PG for Boys,Ghaziabad,3500,4430,0.79,Inactive,29,few details published,False
+MRT018,Bimal Niwas PG,Meerut,3300,4110,0.8,Partially Verified,57,,False
+PG170,PG for Boys Block D,Ghaziabad,6000,7540,0.8,Unverified,43,not verified,False
+PG049,Balaji PG Noida Sector 62,Noida,6000,7440,0.81,Partially Verified,100,,False
+PG0023,SHIV PG,Noida,6000,7280,0.82,Partially Verified,100,,False
+PG075,Boys Hostel,Noida,6000,7300,0.82,Partially Verified,100,,False
+PG0081,Niksam Girls PG Noida Sector 63,Noida,8500,10320,0.82,Partially Verified,100,,False
+PG0108,Star PG,Noida,7000,8540,0.82,Partially Verified,86,,False
+PG0144,Live on MNS155,Gurugram,6000,7320,0.82,Unverified,100,not verified,False
+PG0031,Raj Homes Sec 62 Noida,Noida,6000,7260,0.83,Partially Verified,86,,False
+MRT022,Yadav P.G,Meerut,4000,4810,0.83,Partially Verified,57,,False
+PG120,Gopalji PG Hostel and Foods,Meerut,6500,7800,0.83,Pending Verification,57,not verified,False
+PG034,LUXO PG SECTOR-62,Noida,6000,7120,0.84,Partially Verified,71,,False
+PG0005,The Royal P.G.,Noida,6000,7090,0.85,Partially Verified,86,,False
+PG136,Paras Boys PG,Meerut,4500,5270,0.85,Pending Verification,43,not verified,False
+PG066,Apna Niwas Girls PG,Noida,6500,7580,0.86,Partially Verified,100,,False
+PG0086,Shft-In PG Marvel,Noida,7500,8680,0.86,Partially Verified,100,,False
+PG0131,The Lounge by Ziffyhomes,Gurugram,6499,7590,0.86,Unverified,86,not verified,False
+PG070,Chand Rooms And PG,Noida,6000,6920,0.87,Partially Verified,100,,False
+PG0102,Gupta Luxury Boys and Girls PG,Noida,7500,8640,0.87,Partially Verified,100,,False
+PG0083,Comfort Stay PG,Noida,6999,7960,0.88,Partially Verified,86,,False
+PG0115,PG for Anyone,Noida,8000,9110,0.88,Unverified,86,not verified,False
+PG107,The Mumma's Boys Hostel,Meerut,5000,5680,0.88,Pending Verification,57,not verified,False
+PG139,Panghals Residency,Meerut,4500,5130,0.88,Pending Verification,43,not verified,False
+PG077,NKPG for Boys and Girls,Noida,8000,9020,0.89,Partially Verified,100,,False
+PG0126,BDT LIVING,Gurugram,8000,9020,0.89,Pending Verification,86,not verified,False
+PG0015,RN7 Luxury PG,Noida,7500,8360,0.9,Partially Verified,100,,False
+PG040,Riddhi Siddhi Homes PG,Noida,7499,8370,0.9,Partially Verified,100,,False
+PG0105,Royal Luxury Boys and Girls PG,Noida,6500,7240,0.9,Partially Verified,86,,False
+PG0132,Luv Kush Apartment,Gurugram,6000,6670,0.9,Unverified,100,not verified,False
+PG0140,SaiHomesRooms,Gurugram,6500,7190,0.9,Unverified,100,not verified,False
+PG105,Samriddhi Boys Hostel PG,Meerut,7500,8320,0.9,Pending Verification,86,not verified,False
+PG157,PG for Boys Green City,Ghaziabad,4000,4440,0.9,Inactive,29,few details published,False
+PG038,Golden PG hostel,Noida,7000,7650,0.91,Partially Verified,71,,False
+PG0092,The Safe Home PG,Noida,9000,9860,0.91,Partially Verified,86,,False
+PG0139,1RK Furnished Sector-65,Gurugram,7500,8260,0.91,Unverified,100,not verified,False
+PG154,PG for Boys Crossings Republik,Ghaziabad,6500,7130,0.91,Inactive,43,,False
+PG0006,SKY PG for Boys and Girls,Noida,8500,9250,0.92,Partially Verified,100,,False
+PG0012,SK PG,Noida,8400,9100,0.92,Partially Verified,71,,False
+PG072,RAISONS PREMIUM PG,Noida,6999,7620,0.92,Partially Verified,86,,False
+PG0085,Radhey Shyam PG,Noida,8500,9260,0.92,Partially Verified,100,,False
+PG0087,Grihum PG,Noida,7500,8170,0.92,Partially Verified,100,,False
+PG0088,Cozy Corner Pg,Noida,9500,10280,0.92,Partially Verified,100,,False
+PG0098,SK ENTERPRISES,Noida,7500,8170,0.92,Partially Verified,100,,False
+PG0110,Royal Home,Noida,8500,9200,0.92,Partially Verified,86,,False
+MRT021,Girls PG,Meerut,4000,4370,0.92,Partially Verified,57,,False
+PG102,AKSNA Boys and Girls PG,Meerut,8000,8650,0.92,Pending Verification,57,not verified,False
+PG109,Koyal Boys Hostel,Meerut,7000,7650,0.92,Pending Verification,43,not verified,False
+PG0026,Maa Sarswati Co Living PG,Noida,9500,10250,0.93,Partially Verified,100,,False
+PG063,Republic PG,Noida,7500,8050,0.93,Partially Verified,100,,False
+PG0106,Stay Your PG,Noida,6500,6960,0.93,Partially Verified,100,,False
+PG0129,Balraj Tyagi's apartments,Gurugram,9000,9690,0.93,Unverified,100,not verified,False
+PG118,PG For Girls,Meerut,6500,7020,0.93,Pending Verification,43,not verified,False
+PG123,Lachit Hostel,Meerut,6500,6990,0.93,Pending Verification,43,not verified,False
+PG155,PG for Boys Dundahera,Ghaziabad,3500,3760,0.93,Inactive,29,few details published,False
+PG160,PG for Girls,Ghaziabad,3500,3760,0.93,Inactive,29,few details published,False
+PG0009,The Comfort PG,Noida,6500,6880,0.94,Partially Verified,100,,False
+PG076,Shree Krishan Girls PG,Noida,6500,6950,0.94,Partially Verified,100,,False
+PG0130,Dayma house,Gurugram,6500,6940,0.94,Unverified,100,not verified,False
+MRT014,Tyagi Pg 133,Meerut,6000,6360,0.94,Partially Verified,71,,False
+PG119,Raj Hostel,Meerut,6000,6390,0.94,Pending Verification,43,not verified,False
+PG141,PG for Rent,Meerut,5000,5320,0.94,Pending Verification,57,not verified,False
+PG068,Smart PG for Girls,Noida,6500,6860,0.95,Partially Verified,100,,False
+PG0117,TYAGI PG,Gurugram,6500,6810,0.95,Unverified,100,not verified,False
+PG0135,Chandila 1RK ROOM,Gurugram,8500,8920,0.95,Unverified,86,not verified,False
+PG114,DPS Girls Hostel,Meerut,6999,7350,0.95,Pending Verification,57,not verified,False
+PG0007,Diamond's PG,Noida,8000,8360,0.96,Partially Verified,100,,False
+PG0016,SKT HOME Girls PG,Noida,8500,8870,0.96,Partially Verified,100,,False
+PG0099,The Royal Gold P.G,Noida,8000,8300,0.96,Partially Verified,100,,False
+PG159,PG for Girls,Ghaziabad,4000,4160,0.96,Inactive,29,few details published,False
+PG0024,Shree Krishan Girls PG,Noida,8500,8810,0.97,Partially Verified,100,,False
+PG051,Shikha Girls PG and Hostel,Noida,8500,8750,0.97,Partially Verified,71,,False
+PG057,SREE SHYAM PG,Noida,7999,8270,0.97,Partially Verified,100,,False
+PG113,Urmila Devi Girls PG and Hostel,Meerut,7500,7720,0.97,Pending Verification,43,not verified,False
+PG117,BUNS Boys Hostel,Meerut,7500,7730,0.97,Pending Verification,57,not verified,False
+PG121,PG for Rent,Meerut,6500,6700,0.97,Pending Verification,43,not verified,False
+PG158,Nirankari PG,Ghaziabad,4000,4140,0.97,Inactive,29,few details published,False
+PG033,Government Women's Hostel,Noida,8000,8190,0.98,Partially Verified,100,,False
+PG048,Second Home PG,Noida,7000,7140,0.98,Partially Verified,100,,False
+PG053,HERITAGE LUXURY BOYS PG,Noida,8500,8670,0.98,Partially Verified,100,,False
+PG0122,Chandila's Rental Rooms,Gurugram,7500,7620,0.98,Unverified,100,not verified,False
+PG0128,BD Tyagi Homes,Gurugram,8500,8680,0.98,Unverified,100,not verified,False
+PG0008,Raisons Premium PG,Noida,6999,7040,0.99,Partially Verified,86,,False
+PG035,Gaurav Homes,Noida,6500,6570,0.99,Partially Verified,71,,False
+PG056,GIVA Comfortable PG,Noida,6500,6550,0.99,Partially Verified,71,,False
+PG061,Diamond's PG Boys and Girls,Noida,8500,8550,0.99,Partially Verified,100,,False
+PG071,Bhagwati PG,Noida,6500,6560,0.99,Partially Verified,100,,False
+PG0082,Madhav PG,Noida,10500,10640,0.99,Partially Verified,100,,False
+PG0096,Staymates PG Boys and Girls,Noida,8000,8070,0.99,Partially Verified,86,,False
+PG0111,Glorious Boys and Girls PG,Noida,9500,9640,0.99,Partially Verified,100,,False
+PG0125,Rawat homes,Gurugram,6500,6590,0.99,Unverified,100,not verified,False
+PG112,BUNS Boys Hostel,Meerut,8000,8080,0.99,Pending Verification,57,not verified,False
+PG137,Gori Kunjan PG,Meerut,5000,5030,0.99,Pending Verification,43,not verified,False
+PG165,MJ Safachatt PG,Ghaziabad,6000,6060,0.99,Unverified,43,not verified,False
+PG0004,Misha Royal Home PG,Noida,6500,6490,1.0,Partially Verified,86,,False
+PG0018,Sector 62 Boys PG,Noida,8500,8480,1.0,Partially Verified,100,,False
+PG044,HelloWorld ElectronicCity,Noida,8500,8520,1.0,Partially Verified,71,,False
+PG122,Gurukul Girls Hostel,Meerut,6000,6020,1.0,Pending Verification,43,not verified,False
+PG065,SKY PG FOR BOYS AND GIRLS,Noida,7000,6900,1.01,Partially Verified,100,,False
+PG0103,Daya PG 19,Noida,9000,8920,1.01,Partially Verified,100,,False
+PG0104,Living Point PG,Noida,7500,7410,1.01,Partially Verified,100,,False
+PG0143,PG for Anyone,Gurugram,7000,6950,1.01,Inactive,86,,False
+PG0013,Satnam PG,Noida,12000,11760,1.02,Partially Verified,86,,False
+PG0027,SHREE PG,Noida,9500,9300,1.02,Partially Verified,100,,False
+PG060,Misha Royal Home PG,Noida,7600,7420,1.02,Partially Verified,86,,False
+PG0124,Sai homes 1RK,Gurugram,7500,7370,1.02,Unverified,100,not verified,False
+GZ002,Krishna PG,Ghaziabad,6500,6380,1.02,Pending Verification,86,not verified,False
+PG167,PG for Boys B Block,Ghaziabad,9000,8820,1.02,Unverified,43,not verified,False
+PG0019,PGNoida.com,Noida,7500,7270,1.03,Partially Verified,100,,False
+PG0022,P.N PG (Pari Niwas),Noida,9000,8710,1.03,Partially Verified,100,,False
+PG037,Anchal PG For Boys,Noida,8500,8290,1.03,Partially Verified,86,,False
+PG055,Govardhan Dham Complex,Noida,6000,5840,1.03,Unverified,71,not verified,False
+PG0138,Guru PG,Gurugram,7500,7300,1.03,Pending Verification,86,not verified,False
+PG0141,Pankaj Gurgaon,Gurugram,9500,9230,1.03,Unverified,100,not verified,False
+PG106,DS Chaudhari PG Service,Meerut,9000,8740,1.03,Pending Verification,71,not verified,False
+PG0028,Nex GenZ PG,Noida,10500,10070,1.04,Partially Verified,100,,False
+PG074,Pg for Girls Only,Noida,7500,7240,1.04,Partially Verified,100,,False
+PG0002,Andhra Prince PG-62,Noida,7500,7130,1.05,Unverified,100,not verified,False
+PG069,ANUJ PG,Noida,8500,8070,1.05,Partially Verified,100,,False
+PG0097,BRS HOMES,Noida,8500,8080,1.05,Partially Verified,100,,False
+PG156,PG for Boys Dundahera,Ghaziabad,3800,3620,1.05,Inactive,29,few details published,False
+PG168,PG for Girls B Block,Ghaziabad,9000,8550,1.05,Unverified,43,not verified,False
+PG0014,Noida Women Hostel,Noida,8400,7960,1.06,Partially Verified,100,,False
+PG078,SHIV PG,Noida,9000,8380,1.07,Partially Verified,100,,False
+PG0100,Paid Guest,Noida,9500,8860,1.07,Partially Verified,86,,False
+PG0136,Renting room,Gurugram,9500,8870,1.07,Unverified,86,not verified,False
+PG128,Shiv Boys and Girls Hostel,Meerut,7500,7000,1.07,Pending Verification,43,not verified,False
+PG140,Koyal Boys Hostel,Meerut,5500,5130,1.07,Pending Verification,43,not verified,False
+PG0001,Apna Niwas Girls PG,Noida,10499,9730,1.08,Unverified,100,not verified,False
+PG0017,Luminous Girls PG,Noida,10500,9690,1.08,Partially Verified,100,,False
+PG050,Radhika Girls PG,Noida,9500,8810,1.08,Partially Verified,100,,False
+PG0091,Anjaneya PG Co-Living,Noida,10500,9700,1.08,Partially Verified,100,,False
+PG0113,Radhika Stay PG,Noida,8500,7880,1.08,Partially Verified,100,,False
+PG108,JK Hostel Boys PG,Meerut,6500,6000,1.08,Pending Verification,57,not verified,False
+PG129,Pankaj Rana Boys Hostel,Meerut,7000,6500,1.08,Pending Verification,43,not verified,False
+PG130,KN Hostel PGs,Meerut,6000,5570,1.08,Unverified,43,not verified,False
+PG0127,Chandila 1RK ROOM,Gurugram,7500,6900,1.09,Unverified,86,not verified,False
+PG169,PG for Boys H Block,Ghaziabad,9000,8220,1.09,Unverified,43,not verified,False
+PG0003,SREE SHYAM PG,Noida,7500,6850,1.1,Unverified,100,not verified,False
+PG062,The Comfort PG,Noida,9500,8610,1.1,Partially Verified,100,,False
+PG0101,COMFORT STAY INN PG,Noida,10500,9540,1.1,Partially Verified,100,,False
+PG0116,PG for Anyone Near SJM Hospital,Noida,12000,10870,1.1,Unverified,86,not verified,False
+PG036,NS PG,Noida,7000,6300,1.11,Partially Verified,71,,False
+PG079,P.N PG Pari Niwas,Noida,9500,8580,1.11,Partially Verified,100,,False
+PG0095,Daya Homes PG,Noida,9500,8590,1.11,Partially Verified,86,,False
+PG0094,Hello Inn,Noida,8500,7570,1.12,Partially Verified,100,,False
+PG0089,PSV Hostel & Rooms,Noida,8500,7550,1.13,Partially Verified,86,,False
+PG110,Panghal's Residency,Meerut,8500,7530,1.13,Pending Verification,43,not verified,False
+PG116,The Admiral Men PG,Meerut,8000,7070,1.13,Pending Verification,57,not verified,False
+PG125,VHR Boys Hostel,Meerut,7000,6180,1.13,Pending Verification,43,not verified,False
+PG131,Galaxy PG For Girls,Meerut,6000,5310,1.13,Inactive,43,,False
+PG0142,Apna Room,Gurugram,7500,6590,1.14,Unverified,100,not verified,False
+PG064,Diamond Comfort Stay PG,Noida,7500,6530,1.15,Partially Verified,100,,False
+PG073,Krishna PG,Noida,6500,5640,1.15,Partially Verified,86,,False
+PG0096-2,Staymates PG Boys and Girls,Noida,9000,7830,1.15,Partially Verified,86,,False
+PG0109,Green Nest PG,Noida,7999,6960,1.15,Partially Verified,100,,False
+PG115,PG for Rent,Meerut,8500,7410,1.15,Pending Verification,57,not verified,False
+PG067,Siya Premium Girls Hostel,Noida,8000,6910,1.16,Partially Verified,100,,False
+PG0133,Manish PG for Anyone,Gurugram,13500,11620,1.16,Pending Verification,86,not verified,False
+PG127,Rental Home PG For Boys,Meerut,7500,6450,1.16,Pending Verification,43,not verified,False
+PG0025,Verma House,Noida,7500,6380,1.17,Partially Verified,100,,False
+PG0123,Mahesh Dedha Sarpanch,Gurugram,8500,7240,1.17,Unverified,100,not verified,False
+PG043,Golden Prime PG,Noida,7500,6350,1.18,Partially Verified,100,,False
+PG047,SK Enterprises,Noida,8500,7180,1.18,Partially Verified,71,,False
+PG0029,Seestay Co Living PG,Noida,9500,8010,1.19,Partially Verified,100,,False
+PG0134,Boys PG,Gurugram,7500,6320,1.19,Pending Verification,86,not verified,False
+PG054,Your Space Girls Hostel,Noida,10500,8750,1.2,Partially Verified,100,,False
+PG0090,Rudra Homes & PG,Noida,9500,7930,1.2,Partially Verified,86,,False
+PG135,Fauji Girls PG,Meerut,6000,5010,1.2,Pending Verification,43,not verified,False
+PG0021,Luxury Stay Homes Boys and Girls PG,Noida,10500,8620,1.22,Partially Verified,100,,False
+PG0112,Staygic,Noida,10500,8610,1.22,Partially Verified,100,,False
+MRT016,Unite Residences PG,Meerut,10000,8210,1.22,Partially Verified,86,,False
+PG0137,JS PG/Paying Guest for Boys and Girls,Gurugram,12000,9770,1.23,Pending Verification,86,not verified,False
+PG0030,Swarg PG,Noida,9000,7230,1.24,Partially Verified,86,,False
+PG045,NOD-16 Vizima Casa,Noida,11000,8850,1.24,Partially Verified,86,,False
+PG052,Divine PG,Noida,9500,7640,1.24,Partially Verified,71,,False
+PG058,The Royal P.G.,Noida,10500,8360,1.26,Partially Verified,100,,False
+PG0084,Welcome Inn PG Premium Stay,Noida,9500,7500,1.27,Partially Verified,100,,False
+PG0093,House of Stories PG,Noida,12500,9570,1.31,Partially Verified,100,,False
+MRT003,Masand PG & homestay,Meerut,7000,5350,1.31,Partially Verified,71,,False
+GZ001,Rama PG,Ghaziabad,7000,5190,1.35,Pending Verification,57,not verified,False
+PG142,KN Hostel PGs,Meerut,6400,4700,1.36,Pending Verification,57,not verified,False
+PG0020,NKPG for Boys and Girls,Noida,9500,6920,1.37,Partially Verified,100,,False
+PG153,PG for Boys Dundahera,Ghaziabad,9000,6330,1.42,Inactive,43,,False
+MRT017,Umang Singhal PG,Meerut,4500,2880,1.56,Partially Verified,57,,False
+PG042,Hostel Soho 62,Noida,13000,8190,1.59,Partially Verified,86,,False
+MRT008,SODHI PG,Meerut,8000,5020,1.59,Partially Verified,57,,False
+PG111,Apricit PG and Hostel,Meerut,10000,6250,1.6,Inactive,71,,False

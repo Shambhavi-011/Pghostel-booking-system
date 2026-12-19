@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import axios from 'axios';
+import api from '../api';
 
 const MEERUT_LOCATIONS = [
   { name: 'MIET College (NH-58 Baghpat Bypass)', lat: 28.9734, lng: 77.6394, locality: 'Baghpat Road / NH-58' },
@@ -47,7 +47,7 @@ const AdminDashboard = () => {
 
   const fetchProperties = async () => {
     try {
-      const res = await axios.get('/api/properties');
+      const res = await api.get('/api/properties');
       setProperties(res.data || []);
     } catch (err) {
       console.error('Failed to fetch properties:', err);
@@ -98,7 +98,7 @@ const AdminDashboard = () => {
         longitude: Number(formData.longitude),
       };
 
-      await axios.post('/api/properties/add', payload);
+      await api.post('/api/properties/add', payload);
 
       setToast({ type: 'success', message: `🎉 "${formData.pgName}" added successfully to AlgoRooms!` });
       // Reset form

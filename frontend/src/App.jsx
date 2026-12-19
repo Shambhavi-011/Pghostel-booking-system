@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import axios from 'axios';
+import api from './api';
 import { CATALOG_PROPERTIES } from './data';
 import Navbar from './components/Navbar';
 import MapComponent from './components/MapComponent';
@@ -24,7 +24,7 @@ const Home = () => {
   const [visibleCount, setVisibleCount] = useState(4); // Shuru mein 4 PGs dikhenge
 
   useEffect(() => {
-    axios.get("http://localhost:8080/api/properties")
+    api.get("/api/properties")
       .then(response => {
         if (Array.isArray(response.data) && response.data.length > 0) {
           setAllProperties(response.data);

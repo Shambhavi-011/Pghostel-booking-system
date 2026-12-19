@@ -1,0 +1,86 @@
+{
+  "model": "rent_model",
+  "version": "2.0.0",
+  "algorithm": "gradient_boosting",
+  "trained_at": "2026-12-19T23:46:42",
+  "target": "price_min (INR / month)",
+  "features": [
+    "city",
+    "area",
+    "gender",
+    "ac",
+    "food_mess",
+    "laundry",
+    "room_cleaning",
+    "electricity_availability",
+    "listing_type",
+    "has_single",
+    "has_double",
+    "has_triple",
+    "has_four",
+    "shared_unspecified",
+    "sharing_unknown",
+    "latitude",
+    "longitude",
+    "average_rating",
+    "log_review_count"
+  ],
+  "categorical": [
+    "city",
+    "area",
+    "gender",
+    "ac",
+    "food_mess",
+    "laundry",
+    "room_cleaning",
+    "electricity_availability",
+    "listing_type"
+  ],
+  "binary": [
+    "has_single",
+    "has_double",
+    "has_triple",
+    "has_four",
+    "shared_unspecified",
+    "sharing_unknown"
+  ],
+  "numeric": [
+    "latitude",
+    "longitude",
+    "average_rating",
+    "log_review_count"
+  ],
+  "training_rows": 215,
+  "data_file": "dataset/pghostelexcelnew.xlsx",
+  "data_sha256": "1258a3decf49f6ccf52c91dbcb1155db0b31e7399b9b3117837abe86981d750e",
+  "sklearn_version": "1.7.2",
+  "numpy_version": "2.3.4",
+  "cv": "RepeatedKFold(5 splits x 3 repeats)",
+  "metrics": {
+    "baseline_city_median": {
+      "mae": 1419.1751937984495,
+      "mae_std": 155.4479354503594,
+      "mape": 0.23234601890945536,
+      "r2": 0.1755553025211735
+    },
+    "ridge": {
+      "mae": 1063.1031136086137,
+      "mae_std": 105.46478405989431,
+      "mape": 0.1703430952423674,
+      "r2": 0.5556536393273929
+    },
+    "random_forest": {
+      "mae": 1011.4957152280967,
+      "mae_std": 123.94191476464793,
+      "mape": 0.16655551242571986,
+      "r2": 0.5640651800930636
+    },
+    "gradient_boosting": {
+      "mae": 1000.6878850675708,
+      "mae_std": 142.3319842565725,
+      "mape": 0.1582815450532148,
+      "r2": 0.5862836343385844
+    }
+  },
+  "improvement_over_baseline": 0.295
+}

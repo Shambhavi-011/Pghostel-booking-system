@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import axios from 'axios';
+import api from '../api';
 
 const OwnerDashboard = () => {
   const [requests, setRequests] = useState([]);
@@ -18,8 +18,8 @@ const OwnerDashboard = () => {
     }
     try {
       const [bookingResponse, propertyResponse] = await Promise.all([
-        axios.get('/api/bookings'),
-        axios.get('/api/properties/all'),
+        api.get('/api/bookings'),
+        api.get('/api/properties/all'),
       ]);
       if (!Array.isArray(bookingResponse.data) || !Array.isArray(propertyResponse.data)) {
         throw new Error('The booking or property API returned an invalid response.');
@@ -49,7 +49,7 @@ const OwnerDashboard = () => {
   const updateStatus = async (bookingId, status) => {
     setUpdatingId(bookingId);
     try {
-      await axios.put(`/api/bookings/${bookingId}/status`, null, { params: { status } });
+      await api.put(`/api/bookings/${bookingId}/status`, null, { params: { status } });
       setToast(`Booking ${status.toLowerCase()} successfully.`);
       await fetchRequests();
       setSelectedRequest(null);

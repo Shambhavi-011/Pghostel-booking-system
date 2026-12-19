@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import axios from 'axios';
+import api from '../api';
 
 const MyBookings = () => {
   const [bookings, setBookings] = useState([]);
@@ -26,8 +26,8 @@ const MyBookings = () => {
     setLoading(true);
     try {
       const [bookingsRes, propsRes] = await Promise.all([
-        axios.get('/api/bookings'),
-        axios.get('/api/properties/all'),
+        api.get('/api/bookings'),
+        api.get('/api/properties/all'),
       ]);
 
       const propsMap = new Map((propsRes.data || []).map((p) => [p.id, p]));
@@ -52,19 +52,19 @@ const MyBookings = () => {
   // Handle ₹500 Token Payment for Confirmed Bookings
   const handlePayToken = async (booking) => {
     setPayingBookingId(booking.id);
-    const vivaEmail = localStorage.getItem('userEmail') || '';
+    const userEmail = localStorage.getItem('userEmail') || '';
 
     try {
       await loadRazorpayScript();
 
       // 1. Create order
-      const orderRes = await axios.post('/api/bookings/create-order');
+      const orderRes = await api.post('/api/bookings/create-order');
       const { orderId, amount, currency, keyId } = orderRes.data;
 
       // 2. Demo simulation fallback if key is placeholder
       if (!keyId || keyId.includes('placeholder')) {
         const simulatedPaymentId = 'pay_demo_' + Date.now();
-        await axios.put(`/api/bookings/${booking.id}/payment`, null, {
+        await api.put(`/api/bookings/${booking.id}/payment`, null, {
           params: { paymentId: simulatedPaymentId, paymentStatus: 'PAID' },
         });
 
@@ -86,7 +86,7 @@ const MyBookings = () => {
         order_id: orderId,
         handler: async function (response) {
           try {
-            await axios.put(`/api/bookings/${booking.id}/payment`, null, {
+            await api.put(`/api/bookings/${booking.id}/payment`, null, {
               params: {
                 paymentId: response.razorpay_payment_id,
                 paymentStatus: 'PAID',
@@ -106,7 +106,7 @@ const MyBookings = () => {
         prefill: {
           name: booking.fullName || '',
           contact: booking.phone || '',
-          email: vivaEmail,
+          email: userEmail,
         },
         theme: { color: '#80608f' },
         modal: {

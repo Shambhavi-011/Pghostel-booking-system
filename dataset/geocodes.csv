@@ -1,0 +1,232 @@
+pg_id,latitude,longitude,geocode_precision,geocode_query,geocode_match
+GZ001,28.6692,77.4538,city,(city centre fallback),
+GZ002,28.632295,77.450255,address,"Chipiyana Buzurg, Ghaziabad, Uttar Pradesh, India","Chipiyana Buzurg ABES Road, Ghaziabad, Uttar Pradesh, 201001, India"
+GZ003,28.6692,77.4538,city,(city centre fallback),
+MRT001,28.959294,77.731123,locality,"Sector 2, Meerut, Uttar Pradesh, India","Sector 2, Shastri Nagar, Meerut, Uttar Pradesh, India"
+MRT002,28.9845,77.7064,city,(city centre fallback),
+MRT003,28.9845,77.7064,city,(city centre fallback),
+MRT004,28.9845,77.7064,city,(city centre fallback),
+MRT005,28.9845,77.7064,city,(city centre fallback),
+MRT006,28.9845,77.7064,city,(city centre fallback),
+MRT007,28.9845,77.7064,city,(city centre fallback),
+MRT008,28.995281,77.705716,locality,"Begum Bridge, Meerut, Uttar Pradesh, India","Begum Pul, P L Sharma Road, Shiv Lok, Meerut, Uttar Pradesh, 250001, India"
+MRT009,28.98985,77.70961,locality,"Begum Bagh, Meerut, Uttar Pradesh, India","Begum Bagh, Meerut, Uttar Pradesh, 250001, India"
+MRT010,28.96124,77.732051,locality,"Om Nagar, Meerut, Uttar Pradesh, India","Om Kirana, Nai Sadak, Shastri Nagar, Meerut, Uttar Pradesh, 250001, India"
+MRT011,28.9845,77.7064,city,(city centre fallback),
+MRT012,28.959294,77.731123,locality,"Sector 2 Shastri Nagar, Meerut, Uttar Pradesh, India","Sector 2, Shastri Nagar, Meerut, Uttar Pradesh, India"
+MRT013,28.958086,77.634661,landmark,"Subharti University, Meerut, Uttar Pradesh, India","Subharti University, Meerut Bypass, Meerut, Uttar Pradesh, 250001, India"
+MRT014,28.9845,77.7064,city,(city centre fallback),
+MRT015,28.958196,77.722205,locality,"Rambagh Colony, Meerut, Uttar Pradesh, India","Rambagh colony, Meerut, Uttar Pradesh, 250001, India"
+MRT016,28.9845,77.7064,city,(city centre fallback),
+MRT017,29.042035,77.686781,locality,"Meerut Bypass, Meerut, Uttar Pradesh, India","Meerut Bypass, Modipuram, Sardhana, Meerut, Uttar Pradesh, 250110, India"
+MRT018,29.042035,77.686781,locality,"Meerut Bypass, Meerut, Uttar Pradesh, India","Meerut Bypass, Modipuram, Sardhana, Meerut, Uttar Pradesh, 250110, India"
+MRT019,28.989731,77.659747,locality,"Rohta Road, Meerut, Uttar Pradesh, India","Rohta Road, inside city, Meerut, Uttar Pradesh, 250001, India"
+MRT020,29.05722,77.711921,address,"Modipuram, Meerut, Uttar Pradesh, India","Modipuram, Sardhana, Meerut, Uttar Pradesh, 250110, India"
+MRT021,28.9845,77.7064,city,(city centre fallback),
+MRT022,29.05722,77.711921,address,"Modipuram, Meerut, Uttar Pradesh, India","Modipuram, Sardhana, Meerut, Uttar Pradesh, 250110, India"
+PG0001,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0002,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0003,28.615865,77.378539,address,"Block B Sector 62, Noida, Uttar Pradesh, India","ANR Software Private Limited, B 103-104, B Block Road, Sector 64, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201301, India"
+PG0004,28.620117,77.368337,locality,"Chauhan Market B, Sector 62, Noida, Uttar Pradesh, India","Chauhan Market Road, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0005,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0006,28.614857,77.377007,locality,"B Block Road, Sector 62, Noida, Uttar Pradesh, India","B Block Road, Sector 64, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0007,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0008,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0009,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0010,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0011,28.605034,77.353468,locality,"Industrial Area Sector, Sector 62, Noida, Uttar Pradesh, India","Sector 57, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+PG0012,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0013,28.605034,77.353468,locality,"Industrial Area Sector, Sector 62, Noida, Uttar Pradesh, India","Sector 57, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+PG0014,28.609013,77.360564,locality,"C Block Sector 62, Noida, Uttar Pradesh, India","C Block Park, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201303, India"
+PG0015,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0016,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0017,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0018,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0019,28.622315,77.366088,locality,"C Tower, Sector 62, Noida, Uttar Pradesh, India","Tower C, Oshy Marg, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0020,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0021,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0022,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0023,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0024,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0025,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0026,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0027,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0028,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0029,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0030,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0031,28.620117,77.368337,locality,"Chauhan Market Road, Sector 62, Noida, Uttar Pradesh, India","Chauhan Market Road, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0081,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0082,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0083,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0084,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0085,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0086,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0087,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0088,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0089,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0090,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0091,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0092,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0093,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0094,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0095,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0096,28.616631,77.3807,locality,"Sector 63 Road, Noida, Uttar Pradesh, India","Sector 63 Road, Sector 64, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0096-2,28.616631,77.3807,locality,"Sector 63 Road, Noida, Uttar Pradesh, India","Sector 63 Road, Sector 64, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0097,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0098,28.626299,77.37543,landmark,"Electronic City Metro, Noida, Uttar Pradesh, India","State Bank of India, Electronic City Metro Station Road, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG0099,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0100,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0101,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0102,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0103,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0104,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0105,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0106,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0107,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0108,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0109,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0110,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0111,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0112,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0113,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0114,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0115,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0116,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG0117,28.394585,77.075099,address,"Medawas Sector 64, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0122,28.394585,77.075099,locality,"Medawas Sector 64 Gurugram, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0123,28.394585,77.075099,locality,"Medawas Sector 64 Gurugram, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0124,28.394585,77.075099,locality,"Medawas Sector 64 Gurugram, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0125,28.4595,77.0266,city,(city centre fallback),
+PG0126,28.394585,77.075099,address,"Medawas Sector 64 Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0127,28.394585,77.075099,locality,"Medawas Sector 64, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0128,28.394585,77.075099,locality,"Medawas Sector 64, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0129,28.394585,77.075099,locality,"Medawas Sector 64, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0130,28.394585,77.075099,locality,"Medawas Sector 64, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0131,28.394585,77.075099,locality,"Medawas Sector 64 Gurugram, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0132,28.4595,77.0266,city,(city centre fallback),
+PG0133,28.403137,77.100314,locality,"Maidawas Road, Gurugram, Haryana, India","Maidawas Road, Sector 59, Ireo City, Sohna, Gurgaon, Haryana, 122008, India"
+PG0134,28.391899,77.060977,locality,"Kadarpur Road Sector, Gurugram, Haryana, India","Kadarpur Road, Sector 67, Gurgaon, Haryana, 122008, India"
+PG0135,28.394585,77.075099,locality,"Medawas Sector 64 Gurugram, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0136,28.391464,77.076198,locality,"Sector 64 Gurugram Haryana, Gurugram, Haryana, India","Sector 64, Gurgaon, Haryana, 122008, India"
+PG0137,28.4595,77.0266,city,(city centre fallback),
+PG0138,28.4595,77.0266,city,(city centre fallback),
+PG0139,28.394585,77.075099,locality,"Medawas Sector, Gurugram, Haryana, India","Medawas Village Road, Sector 64, Gurgaon, Haryana, 122008, India"
+PG0140,28.4595,77.0266,city,(city centre fallback),
+PG0141,28.401082,76.936819,locality,"Heights Sector, Gurugram, Haryana, India","New Town Heights, Sector 86, Manesar, Gurgaon, Haryana, India"
+PG0142,28.4595,77.0266,city,(city centre fallback),
+PG0143,28.4595,77.0266,city,(city centre fallback),
+PG0144,28.370217,76.961116,address,"Sector 80 Gurugram Haryana 122012, Haryana, India","Sector 80, Manesar, Gurgaon, Haryana, India"
+PG033,28.609013,77.360564,locality,"C Block Industrial, Sector 62, Noida, Uttar Pradesh, India","C Block Park, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201303, India"
+PG034,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG035,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG036,28.620117,77.368337,locality,"Chauhan Market Road, Sector 62, Noida, Uttar Pradesh, India","Chauhan Market Road, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG037,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG038,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG039,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG040,28.621145,77.364349,locality,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG041,28.605034,77.353468,locality,"Industrial Area Sector, Sector 62, Noida, Uttar Pradesh, India","Sector 57, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+PG042,28.605034,77.353468,locality,"Industrial Area Sector, Sector 62, Noida, Uttar Pradesh, India","Sector 57, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+PG043,28.5355,77.391,city,(city centre fallback),
+PG044,28.613707,77.351921,locality,"and 515 Khora, Noida, Uttar Pradesh, India","Mata Kaushalya Clinic and Physiotherapy Centre, Thapar Gate Road, Khora, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201301, India"
+PG045,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG046,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG047,28.596109,77.379491,area,"Sector 63, Noida, Uttar Pradesh, India","Sector 63 Road, Mamura, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201316, India"
+PG048,28.618682,77.396283,area,"Sector 63A, Noida, Uttar Pradesh, India","Sector 63A, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+PG049,28.614857,77.377007,locality,"B Block Road, Sector 62, Noida, Uttar Pradesh, India","B Block Road, Sector 64, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG050,28.618756,77.37261,landmark,"Fortis Hospital, Noida, Uttar Pradesh, India","Fortis Hospital, Vishwakarma Road, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201301, India"
+PG051,28.609013,77.360564,locality,"Block B, Sector 62, Noida, Uttar Pradesh, India","C Block Park, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201303, India"
+PG052,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG053,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG054,28.609013,77.360564,locality,"B Block, Sector 62, Noida, Uttar Pradesh, India","C Block Park, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201303, India"
+PG055,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG056,28.5355,77.391,city,(city centre fallback),
+PG057,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG058,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG060,28.620117,77.368337,locality,"Chauhan Market B, Sector 62, Noida, Uttar Pradesh, India","Chauhan Market Road, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG061,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG062,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG063,28.609013,77.360564,locality,"B Block, Sector 62, Noida, Uttar Pradesh, India","C Block Park, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201303, India"
+PG064,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG065,28.614857,77.377007,locality,"B Block Road, Sector 62, Noida, Uttar Pradesh, India","B Block Road, Sector 64, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG066,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG067,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG068,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG069,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG070,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG071,28.619753,77.370388,locality,"Block B Market, Sector 62, Noida, Uttar Pradesh, India","B-block market, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201307, India"
+PG072,28.605034,77.353468,locality,"Industrial Area Sector, Sector 62, Noida, Uttar Pradesh, India","Sector 57, Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+PG073,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG074,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG075,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG076,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG077,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG078,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG079,28.621145,77.364349,area,"Sector 62, Noida, Uttar Pradesh, India","Sector 62, Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201309, India"
+PG102,28.958218,77.642711,locality,"Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG105,28.9845,77.7064,city,(city centre fallback),
+PG106,28.9845,77.7064,city,(city centre fallback),
+PG107,28.958218,77.642711,locality,"Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG108,28.958218,77.642711,address,"B-415 Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG109,28.9845,77.7064,city,(city centre fallback),
+PG110,28.9845,77.7064,city,(city centre fallback),
+PG111,28.9845,77.7064,city,(city centre fallback),
+PG112,28.9845,77.7064,city,(city centre fallback),
+PG113,28.9845,77.7064,city,(city centre fallback),
+PG114,28.968775,77.70639,locality,"Shankar Nagar, Meerut, Uttar Pradesh, India","Pandit Gauri Shankar, Masud Nagar, Meerut, Uttar Pradesh, 250001, India"
+PG115,28.9845,77.7064,city,(city centre fallback),
+PG116,28.958218,77.642711,locality,"Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG117,28.9845,77.7064,city,(city centre fallback),
+PG118,28.9845,77.7064,city,(city centre fallback),
+PG119,28.914017,77.644102,address,"Sector 2 Partapur, Meerut, Uttar Pradesh, India","Raj Hostel, Sector 2, Partapur Flyover, Partapur, Meerut, Uttar Pradesh, 250103, India"
+PG120,28.9845,77.7064,city,(city centre fallback),
+PG121,28.9845,77.7064,city,(city centre fallback),
+PG122,28.986055,77.710095,locality,"Vijay Nagar, Meerut, Uttar Pradesh, India","CGHS Dispensary, Vijay Nagar, Western Kutchery Road, Shiv Lok, Meerut, Uttar Pradesh, 250001, India"
+PG123,28.958086,77.634661,locality,"Subharti University, Meerut, Uttar Pradesh, India","Subharti University, Meerut Bypass, Meerut, Uttar Pradesh, 250001, India"
+PG124,28.958086,77.634661,locality,"Subharti University, Meerut, Uttar Pradesh, India","Subharti University, Meerut Bypass, Meerut, Uttar Pradesh, 250001, India"
+PG125,28.958086,77.634661,locality,"Subharti University NH58, Meerut, Uttar Pradesh, India","Subharti University, Meerut Bypass, Meerut, Uttar Pradesh, 250001, India"
+PG126,28.958218,77.642711,address,"A222 Ved Vyas Puri Phase 1, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG127,28.9845,77.7064,city,(city centre fallback),
+PG128,28.958218,77.642711,locality,"274 Ved Vyas, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG129,28.958218,77.642711,address,"Ved Vyas Puri Phase 1 Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG130,28.958218,77.642711,locality,"Ved Vyas Puri Phase 1, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG131,28.9845,77.7064,city,(city centre fallback),
+PG132,28.958218,77.642711,address,"Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG133,28.958218,77.642711,address,"Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG134,28.958218,77.642711,address,"Ved Vyas Puri Phase 1, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG135,28.958218,77.642711,address,"B271 Ved Vyas Puri Phase 1, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG136,28.958218,77.642711,locality,"Ved Vyas Puri, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG137,28.958218,77.642711,address,"Ved Vyas Puri Phase 1, Meerut, Uttar Pradesh, India","Ved Vyas Puri Phase -1, Meerut, Uttar Pradesh, 250001, India"
+PG138,28.9845,77.7064,city,(city centre fallback),
+PG139,28.9845,77.7064,city,(city centre fallback),
+PG140,28.9845,77.7064,city,(city centre fallback),
+PG141,28.9845,77.7064,city,(city centre fallback),
+PG142,28.9845,77.7064,city,(city centre fallback),
+PG143,28.678808,77.499995,landmark,"Ryan International School Dasna, Ghaziabad, Uttar Pradesh, India","Ryan International School, Dasna, NH9, Ghaziabad, Uttar Pradesh, 201001, India"
+PG143-2,28.632295,77.450255,address,"Plot Number 9 Chipiyana Buzurg, Ghaziabad, Uttar Pradesh, India","Chipiyana Buzurg ABES Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG144,28.635523,77.460391,address,"Chipiyana Buzurg Road, Ghaziabad, Uttar Pradesh, India","Chipiyana Buzurg Road, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201016, India"
+PG145,28.632295,77.450255,address,"Chipiyana Buzurg, Ghaziabad, Uttar Pradesh, India","Chipiyana Buzurg ABES Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG146,28.6692,77.4538,city,(city centre fallback),
+PG147,28.6692,77.4538,city,(city centre fallback),
+PG148,28.6692,77.4538,city,(city centre fallback),
+PG149,28.6692,77.4538,city,(city centre fallback),
+PG150,28.632295,77.450255,locality,"NH24 Chipiyana Buzurg, Ghaziabad, Uttar Pradesh, India","Chipiyana Buzurg ABES Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG151,28.632295,77.450255,locality,"NH24 Chipiyana Buzurg, Ghaziabad, Uttar Pradesh, India","Chipiyana Buzurg ABES Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG152,28.635711,77.369716,locality,"Tower 5 Gold, Ghaziabad, Uttar Pradesh, India","Saya Gold Avenue, 10/1, Ghaziabad, Uttar Pradesh, 201001, India"
+PG153,28.628469,77.434157,locality,"Crossings Republik, Ghaziabad, Uttar Pradesh, India","Crossings Republik, Ghaziabad, Uttar Pradesh, 201001, India"
+PG154,28.628303,77.440517,locality,"Crossings Republik Road, Ghaziabad, Uttar Pradesh, India","Crossings Republik Road, Crossings Republik, Ghaziabad, Uttar Pradesh, 201001, India"
+PG155,28.633573,77.438907,locality,"Dundahera, Ghaziabad, Uttar Pradesh, India","Dundahera, Ghaziabad, Uttar Pradesh, 201001, India"
+PG156,28.633573,77.438907,locality,"Dundahera, Ghaziabad, Uttar Pradesh, India","Dundahera, Ghaziabad, Uttar Pradesh, 201001, India"
+PG157,28.6692,77.4538,city,(city centre fallback),
+PG158,28.6692,77.4538,city,(city centre fallback),
+PG159,28.6692,77.4538,city,(city centre fallback),
+PG160,28.633798,77.445804,landmark,"ABES Engineering College, Ghaziabad, Uttar Pradesh, India","ABES engineering college, ABES College Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG161,28.6692,77.4538,city,(city centre fallback),
+PG162,28.6692,77.4538,city,(city centre fallback),
+PG163,28.689391,77.487754,address,"Govindpuram Ghaziabad, Uttar Pradesh, India","State Bank of India, Main Govindpuram Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG164,28.689391,77.487754,address,"Govindpuram Ghaziabad, Uttar Pradesh, India","State Bank of India, Main Govindpuram Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG165,28.689391,77.487754,address,"Govindpuram Ghaziabad, Uttar Pradesh, India","State Bank of India, Main Govindpuram Road, Ghaziabad, Uttar Pradesh, 201001, India"
+PG166,28.635512,77.446569,locality,"National Highway, Ghaziabad, Uttar Pradesh, India","National Highway 24 Bypass, Ghaziabad, Uttar Pradesh, 201001, India"
+PG167,28.671568,77.333635,locality,"B Block, Ghaziabad, Uttar Pradesh, India","B Block, Surya Nagar, Ghaziabad, Uttar Pradesh, 201001, India"
+PG168,28.671568,77.333635,locality,"B Block, Ghaziabad, Uttar Pradesh, India","B Block, Surya Nagar, Ghaziabad, Uttar Pradesh, 201001, India"
+PG169,28.636653,77.361556,locality,"H Block, Ghaziabad, Uttar Pradesh, India","H block, Aditya Mega City Alleyway, Aditya Mega City, Ghaziabad, Uttar Pradesh, 201014, India"
+PG170,28.684023,77.370678,locality,"Block D, Ghaziabad, Uttar Pradesh, India","Triangular Park, Block D, Sahibabad, Ghaziabad, Uttar Pradesh, 201005, India"

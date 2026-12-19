@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import axios from 'axios';
+import api, { AI_RECOMMEND_URL } from '../api';
 import { CATALOG_PROPERTIES } from '../data';
 
 const cityCenters = {
@@ -151,7 +151,7 @@ const AiMatchmaker = ({ onRecommendations, onLocationFound }) => {
     try {
       let properties = [];
       try {
-        const { data } = await axios.get('/api/properties/all', { timeout: 2500 });
+        const { data } = await api.get('/api/properties/all', { timeout: 2500 });
         if (Array.isArray(data) && data.length > 0) {
           properties = data;
         } else {
@@ -182,8 +182,8 @@ const AiMatchmaker = ({ onRecommendations, onLocationFound }) => {
           laundry: formData.laundry,
           properties,
         };
-        const aiUrl = process.env.REACT_APP_AI_API_URL || 'http://localhost:8000/recommend-pg';
-        const aiResponse = await axios.post(aiUrl, payload, { timeout: 2000 });
+        const aiUrl = AI_RECOMMEND_URL;
+        const aiResponse = await api.post(aiUrl, payload, { timeout: 2000 });
         const aiMatches = aiResponse.data?.recommendations || aiResponse.data?.top_recommendations;
         if (Array.isArray(aiMatches) && aiMatches.length > 0) {
           matches = aiMatches;
@@ -240,7 +240,7 @@ const AiMatchmaker = ({ onRecommendations, onLocationFound }) => {
       let mapLocation = { ...center, name: formData.area.trim() || formData.city };
       if (formData.area.trim()) {
         try {
-          const geoResponse = await axios.get('https://nominatim.openstreetmap.org/search', {
+          const geoResponse = await api.get('https://nominatim.openstreetmap.org/search', {
             params: { format: 'jsonv2', limit: 1, q: `${formData.area}, ${formData.city}` },
             timeout: 2000,
           });

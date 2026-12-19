@@ -11,4 +11,7 @@ import com.miet.pgbooking.entity.User;
 public interface UserRepository extends JpaRepository<User, Long> {
     // Database me email se user dhoondhne ka custom function
     Optional<User> findByEmail(String email);
+
+    // Emails are compared case-insensitively (older accounts may contain capitals)
+    Optional<User> findByEmailIgnoreCase(String email);
 }

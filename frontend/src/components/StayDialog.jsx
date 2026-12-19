@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import axios from 'axios';
+import api, { errorMessage } from '../api';
 import { getPropertyImage, money } from '../data';
 
 const showValue = (value) => {
@@ -58,51 +58,27 @@ export default function StayDialog({ property, close }) {
     setBookingError('');
     setBookingMessage('');
 
-    // --- Keep existing localStorage 'Viva Hack' logic intact ---
-    const vivaUserEmail = localStorage.getItem('userEmail') || '';
-    const vivaUserRole = localStorage.getItem('userRole') || '';
-    const vivaTenantId = localStorage.getItem('tenantId') || null;
+    const tenantId = localStorage.getItem('tenantId');
 
     try {
-      await axios.post('/api/bookings/request', {
+      // status / paymentStatus are decided by the server, so they are not sent
+      await api.post('/api/bookings/request', {
         propertyId: property.id,
         fullName: booking.fullName.trim(),
         phone: booking.phone.trim(),
         moveInDate: booking.moveInDate,
-        tenantId: vivaTenantId ? Number(vivaTenantId) : undefined,
-        status: 'PENDING',
-        paymentStatus: 'UNPAID',
+        tenantId: tenantId ? Number(tenantId) : undefined,
       });
 
-      // Save phone and name to localStorage so student can view 'My Bookings'
+      // Lets 'My Bookings' pre-filter this student's requests
       localStorage.setItem('userPhone', booking.phone.trim());
-      localStorage.setItem('userName', booking.fullName.trim());
 
       setBookingMessage('Request sent to owner! Once the owner accepts your request, your ₹500 token payment option will unlock in "My Bookings".');
     } catch (requestError) {
-      console.warn('Backend offline, saving booking locally for viva demo:', requestError);
-      try {
-        const localBookings = JSON.parse(localStorage.getItem('viva_bookings') || '[]');
-        localBookings.push({
-          id: Date.now(),
-          propertyId: property.id,
-          propertyTitle: property.pgName || 'PG Stay',
-          propertyName: property.pgName || 'PG Stay',
-          fullName: booking.fullName.trim(),
-          phone: booking.phone.trim(),
-          moveInDate: booking.moveInDate,
-          status: 'PENDING',
-          paymentStatus: 'UNPAID',
-          tokenAmount: 500,
-          createdAt: new Date().toISOString(),
-        });
-        localStorage.setItem('viva_bookings', JSON.stringify(localBookings));
-        localStorage.setItem('userPhone', booking.phone.trim());
-        localStorage.setItem('userName', booking.fullName.trim());
-        setBookingMessage('Request sent to owner! Once the owner accepts your request, your ₹500 token payment option will unlock in "My Bookings".');
-      } catch (e) {
-        setBookingError('Cannot reach booking service. Please try again.');
-      }
+      // Only claim success when the server confirmed it. Show the real reason otherwise.
+      setBookingError(requestError.response
+        ? errorMessage(requestError, 'The booking request was not accepted. Please check your details.')
+        : 'The booking service is offline, so your request was NOT sent. Please try again later.');
     } finally {
       setSubmitting(false);
     }

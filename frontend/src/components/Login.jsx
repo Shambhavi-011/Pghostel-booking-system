@@ -1,105 +1,92 @@
 import React, { useState } from 'react';
-import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
+import api, { errorMessage } from '../api';
+
+// Where each role lands after login. The role comes from the server, never from the UI.
+const HOME_BY_ROLE = { ADMIN: '/admin', OWNER: '/owner', TENANT: '/my-bookings' };
+
+const inputStyle = { padding: '12px', borderRadius: '8px', border: '1px solid #d5c8de', outline: 'none' };
 
 const Login = () => {
-  const [role, setRole] = useState('tenant');
   const [isLogin, setIsLogin] = useState(true);
-  
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+  const [notice, setNotice] = useState('');
 
   const navigate = useNavigate();
 
-  const handleSubmit = async (e) => {
-    e.preventDefault(); 
-    
-    const apiUrl = isLogin 
-      ? 'http://localhost:8080/api/users/login' 
-      : 'http://localhost:8080/api/users/signup';
+  const switchMode = () => {
+    setIsLogin(!isLogin);
+    setError('');
+    setNotice('');
+  };
 
-    const payload = isLogin 
-      ? { email, password, role } 
-      : { name, email, password, role };
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setSubmitting(true);
+    setError('');
+    setNotice('');
 
     try {
-      await axios.post(apiUrl, payload);
-      alert(isLogin ? "Login Successful! 🎉" : "Registration Successful! 🎉");
-      
       if (isLogin) {
-        // Login hone par role aur email browser mein save kar lo
-        localStorage.setItem('userRole', role);
-        localStorage.setItem('userEmail', email);
-
-        // Role ke hisaab se sahi page par bhejo
-        if (role === 'admin') {
-          navigate('/admin'); // Admin Dashboard par
-        } else if (role === 'owner') {
-          navigate('/owner'); // Owner Dashboard par
-        } else {
-          navigate('/my-bookings'); // Student Bookings Page par
-        }
+        const { data: user } = await api.post('/api/users/login', { email, password });
+        const role = String(user.role || 'TENANT').toUpperCase();
+        // Interim session until Phase 1 (JWT). The server still decides the role.
+        localStorage.setItem('userId', user.id);
+        localStorage.setItem('tenantId', user.id); // links new bookings to this account
+        localStorage.setItem('userName', user.name);
+        localStorage.setItem('userEmail', user.email);
+        localStorage.setItem('userRole', role.toLowerCase());
+        navigate(HOME_BY_ROLE[role] || '/');
       } else {
-        // Agar signup kiya hai, toh direct login form dikhao
+        await api.post('/api/users/signup', { name, email, password });
         setIsLogin(true);
+        setPassword('');
+        setNotice('Account created. Please log in.');
       }
-      
-    } catch (error) {
-      console.error(error);
-      alert("Error: " + (error.response?.data?.message || "Something went wrong connecting to Backend!"));
+    } catch (requestError) {
+      setError(requestError.response
+        ? errorMessage(requestError)
+        : 'Cannot reach the server. Check that the backend is running.');
+    } finally {
+      setSubmitting(false);
     }
   };
 
   return (
-    <div style={{ maxWidth: "420px", margin: "60px auto", padding: "30px", background: "rgba(255, 255, 255, 0.9)", backdropFilter: "blur(10px)", border: "1px solid #e6d9ef", borderRadius: "15px", boxShadow: "0 10px 25px rgba(128, 96, 143, 0.1)" }}>
-      <h2 style={{ textAlign: "center", marginBottom: "20px", color: "#786d84" }}>
-        {isLogin ? "Welcome to AlgoRooms" : "Create an Account"}
+    <div style={{ maxWidth: '420px', margin: '60px auto', padding: '30px', background: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(10px)', border: '1px solid #e6d9ef', borderRadius: '15px', boxShadow: '0 10px 25px rgba(128, 96, 143, 0.1)' }}>
+      <h2 style={{ textAlign: 'center', marginBottom: '8px', color: '#786d84' }}>
+        {isLogin ? 'Welcome to AlgoRooms' : 'Create a student account'}
       </h2>
+      <p style={{ textAlign: 'center', margin: '0 0 22px', color: '#999', fontSize: '0.85rem' }}>
+        {isLogin
+          ? 'Students, PG owners and admins all log in here.'
+          : 'PG owner accounts are set up by an administrator.'}
+      </p>
 
-      {/* Profile Toggle with Student, Owner, and Admin */}
-      <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "25px", background: "#f4eff7", borderRadius: "8px", padding: "5px", gap: "4px" }}>
-        <button
-          type="button"
-          onClick={() => setRole('tenant')}
-          style={{ flex: 1, padding: "9px 5px", backgroundColor: role === 'tenant' ? "#af87c8" : "transparent", color: role === 'tenant' ? "white" : "#80608f", border: "none", borderRadius: "5px", cursor: "pointer", fontWeight: "bold", transition: "0.3s", fontSize: "0.85rem" }}
-        >
-          🎓 Student
-        </button>
-        <button
-          type="button"
-          onClick={() => setRole('owner')}
-          style={{ flex: 1, padding: "9px 5px", backgroundColor: role === 'owner' ? "#af87c8" : "transparent", color: role === 'owner' ? "white" : "#80608f", border: "none", borderRadius: "5px", cursor: "pointer", fontWeight: "bold", transition: "0.3s", fontSize: "0.85rem" }}
-        >
-          🏠 Owner
-        </button>
-        <button
-          type="button"
-          onClick={() => setRole('admin')}
-          style={{ flex: 1, padding: "9px 5px", backgroundColor: role === 'admin' ? "#af87c8" : "transparent", color: role === 'admin' ? "white" : "#80608f", border: "none", borderRadius: "5px", cursor: "pointer", fontWeight: "bold", transition: "0.3s", fontSize: "0.85rem" }}
-        >
-          🛠️ Admin
-        </button>
-      </div>
-
-      {/* Form with API Submit */}
-      <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
+      <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
         {!isLogin && (
-          <input type="text" placeholder="Full Name" required value={name} onChange={(e) => setName(e.target.value)} style={{ padding: "12px", borderRadius: "8px", border: "1px solid #d5c8de", outline: "none" }} />
+          <input type="text" placeholder="Full Name" required autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} style={inputStyle} />
         )}
-        <input type="email" placeholder="Email Address" required value={email} onChange={(e) => setEmail(e.target.value)} style={{ padding: "12px", borderRadius: "8px", border: "1px solid #d5c8de", outline: "none" }} />
-        <input type="password" placeholder="Password" required value={password} onChange={(e) => setPassword(e.target.value)} style={{ padding: "12px", borderRadius: "8px", border: "1px solid #d5c8de", outline: "none" }} />
-        
-        <button type="submit" style={{ padding: "12px", backgroundColor: "#80608f", color: "white", border: "none", borderRadius: "8px", cursor: "pointer", fontSize: "16px", fontWeight: "bold", marginTop: "10px" }}>
-          {isLogin ? 'Login' : 'Register'} as {role === 'tenant' ? 'Student' : role === 'owner' ? 'PG Owner' : 'Admin'}
+        <input type="email" placeholder="Email Address" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} style={inputStyle} />
+        <input type="password" placeholder="Password" required minLength={isLogin ? undefined : 6} autoComplete={isLogin ? 'current-password' : 'new-password'} value={password} onChange={(e) => setPassword(e.target.value)} style={inputStyle} />
+
+        <button type="submit" disabled={submitting} style={{ padding: '12px', backgroundColor: '#80608f', color: 'white', border: 'none', borderRadius: '8px', cursor: submitting ? 'wait' : 'pointer', fontSize: '16px', fontWeight: 'bold', marginTop: '10px', opacity: submitting ? 0.7 : 1 }}>
+          {submitting ? 'Please wait…' : isLogin ? 'Login' : 'Register'}
         </button>
+
+        {error && <p role="alert" style={{ margin: 0, color: '#c0392b', textAlign: 'center' }}>{error}</p>}
+        {notice && <p role="status" style={{ margin: 0, color: '#287a36', textAlign: 'center' }}>{notice}</p>}
       </form>
 
-      <p style={{ textAlign: "center", marginTop: "20px", color: "#786d84", fontSize: "14px" }}>
-        {isLogin ? "Don't have an account? " : "Already have an account? "}
-        <span onClick={() => setIsLogin(!isLogin)} style={{ color: "#af87c8", fontWeight: "bold", cursor: "pointer", textDecoration: "underline" }}>
-          {isLogin ? "Register here" : "Login here"}
-        </span>
+      <p style={{ textAlign: 'center', marginTop: '20px', color: '#786d84', fontSize: '14px' }}>
+        {isLogin ? "Don't have an account? " : 'Already have an account? '}
+        <button type="button" onClick={switchMode} style={{ background: 'none', border: 'none', padding: 0, color: '#af87c8', fontWeight: 'bold', cursor: 'pointer', textDecoration: 'underline', fontSize: '14px' }}>
+          {isLogin ? 'Register here' : 'Login here'}
+        </button>
       </p>
     </div>
   );
