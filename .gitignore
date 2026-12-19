@@ -1,0 +1,22 @@
+# ---- dependencies & build output ----
+node_modules/
+frontend/build/
+backend/target/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# ---- secrets & local configuration ----
+.env
+.env.*
+!.env.example
+# non-secret dev defaults for the React app (ports, local URLs)
+!frontend/.env.development
+application-local.properties
+
+# ---- OS / editor noise ----
+.idea/
+.DS_Store
+Thumbs.db
+*.log
